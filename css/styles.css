@@ -111,6 +111,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   border-radius: 999px;
 }
 .nav a:hover { background: color-mix(in srgb, var(--teal) 12%, transparent); }
+.nav a.nav-journey {
+  background: var(--navy);
+  color: #f7f3ec;
+}
+.nav a.nav-journey:hover { background: var(--teal); color: #fff; }
+[data-theme="dark"] .nav a.nav-journey { background: #1d4e6b; color: #f7f3ec; }
 .header-tools { display: flex; align-items: center; gap: 8px; }
 .icon-btn, .menu-btn {
   border: 1px solid var(--line);

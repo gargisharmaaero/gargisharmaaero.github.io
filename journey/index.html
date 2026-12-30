@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career Journey | Gargi Sharma</title>
+  <meta name="description" content="Career Journey of Gargi Sharma, from Lady Irwin Senior Secondary School to IB Design Technology teaching at Genesis Global School.">
+  <meta property="og:title" content="Educator Portfolio">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/journey.css">
+</head>
+<body class="journey-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">GS</span>
+        <span>Gargi Sharma</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#timeline">Career</a>
+        <a class="nav-journey" href="./" aria-current="page">Career Journey</a>
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="header-tools">
+        <div class="social-bar" data-social-bar aria-label="Social links"></div>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false">Dark</button>
+        <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="journey-intro wrap">
+      <p class="eyebrow">Career Journey</p>
+      <h1>From school to the IB classroom</h1>
+      <p>Follow Gargi Sharma from Lady Irwin Senior Secondary School through engineering, teaching, makerspaces, and her current role at Genesis Global School.</p>
+    </section>
+
+    <section class="journey-stats" aria-label="Journey figures">
+      <div class="wrap journey-stats-row">
+        <div><b id="stat-years">0</b><span>Years since 2015</span></div>
+        <div><b id="stat-places">0</b><span>Schools and institutions</span></div>
+        <div><b id="stat-summer">0</b><span>Students in the summer programme</span></div>
+      </div>
+    </section>
+
+    <section class="journey-controls wrap" aria-label="Journey controls">
+      <button type="button" class="btn btn-primary" id="journey-play" aria-pressed="true">Pause</button>
+      <button type="button" class="btn btn-ghost" id="journey-replay">Replay</button>
+      <label class="skip-label" for="journey-skip">Skip to stage</label>
+      <select id="journey-skip"></select>
+    </section>
+
+    <section class="journey-stage" id="journey-stage" aria-live="polite">
+      <div class="road-viewport" id="road-viewport">
+        <div class="road-track" id="road-track">
+          <svg class="road-svg" id="road-svg" viewBox="0 0 2200 200" aria-hidden="true">
+            <path id="road-base" d=""></path>
+            <path id="road-draw" d=""></path>
+          </svg>
+          <div id="milestone-layer"></div>
+        </div>
+      </div>
+      <div class="journey-focus wrap">
+        <div class="identity-stage" id="identity-stage" aria-hidden="true"></div>
+        <article class="journey-panel" id="journey-panel">
+          <p class="meta" id="panel-years"></p>
+          <h2 id="panel-title"></h2>
+          <p id="panel-summary"></p>
+          <ul id="panel-details"></ul>
+          <p class="panel-marks" id="panel-marks" hidden></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="journey-static wrap" id="journey-static" hidden>
+      <h2>The full journey</h2>
+      <div id="static-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Gargi Sharma</p>
+      <div class="social-bar" data-social-bar aria-label="Social links"></div>
+    </div>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/gsap.min.js"></script>
+  <script src="../js/journey.js"></script>
+</body>
+</html>

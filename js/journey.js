@@ -18,6 +18,7 @@
       places: ["Lady Irwin Senior Secondary School"],
       yearsSince: 0,
       summer: 0,
+      staff: 0,
     },
     {
       id: "college",
@@ -33,6 +34,7 @@
       places: ["IGNOU"],
       yearsSince: 0,
       summer: 0,
+      staff: 0,
     },
     {
       id: "mtech",
@@ -49,6 +51,7 @@
       places: ["Sharda University", "INMAS DRDO", "Escorts", "SSPL DRDO"],
       yearsSince: 0,
       summer: 0,
+      staff: 0,
     },
     {
       id: "faculty",
@@ -66,6 +69,7 @@
       places: ["Axis Institute of Technology and Management", "Pratap University", "CMR University", "MSME-TC"],
       yearsSince: 3,
       summer: 0,
+      staff: 0,
     },
     {
       id: "makerspace",
@@ -80,6 +84,7 @@
       places: ["Cisco thingQbator", "Project DEFY"],
       yearsSince: 4,
       summer: 0,
+      staff: 0,
     },
     {
       id: "aes",
@@ -100,6 +105,7 @@
       places: ["American Embassy School", "Atal Tinkering Labs", "WhiteHat Jr", "Harvard Graduate School of Education"],
       yearsSince: 8,
       summer: 800,
+      staff: 100,
     },
     {
       id: "inventure",
@@ -121,6 +127,7 @@
       places: ["Inventure Academy", "IIT Gandhinagar", "Maker’s Asylum", "XSEED Education", "EISB"],
       yearsSince: 11,
       summer: 800,
+      staff: 100,
     },
     {
       id: "pgdie",
@@ -136,6 +143,7 @@
       places: ["Christ University"],
       yearsSince: 11,
       summer: 800,
+      staff: 100,
     },
     {
       id: "author",
@@ -154,6 +162,7 @@
       places: ["Routledge", "National Council for Teacher Education", "Makerspace Masters Connect", "IISc", "Pearson PD Academy"],
       yearsSince: 11,
       summer: 800,
+      staff: 100,
     },
     {
       id: "genesis",
@@ -168,6 +177,7 @@
       places: ["Genesis Global School"],
       yearsSince: 11,
       summer: 800,
+      staff: 100,
     },
   ];
 
@@ -200,8 +210,9 @@
     details: document.getElementById("panel-details"),
     marks: document.getElementById("panel-marks"),
     statYears: document.getElementById("stat-years"),
-    statPlaces: document.getElementById("stat-places"),
+    statStaff: document.getElementById("stat-staff"),
     statSummer: document.getElementById("stat-summer"),
+    statStep: document.getElementById("stat-step"),
     staticWrap: document.getElementById("journey-static"),
     staticList: document.getElementById("static-list"),
   };
@@ -212,21 +223,12 @@
   let drag = null;
   let cameraX = 0;
 
-  function placesThrough(i) {
-    const seen = [];
-    stages.slice(0, i + 1).forEach(function (stage) {
-      stage.places.forEach(function (place) {
-        if (seen.indexOf(place) === -1) seen.push(place);
-      });
-    });
-    return seen.length;
-  }
-
   function setStats(i) {
     const stage = stages[i];
     els.statYears.textContent = String(stage.yearsSince);
-    els.statPlaces.textContent = String(placesThrough(i));
+    els.statStaff.textContent = stage.staff ? stage.staff + "+" : "0";
     els.statSummer.textContent = stage.summer ? stage.summer + "+" : "0";
+    els.statStep.textContent = String(i + 1).padStart(2, "0") + " / " + String(stages.length).padStart(2, "0");
   }
 
   function fillPanel(i) {

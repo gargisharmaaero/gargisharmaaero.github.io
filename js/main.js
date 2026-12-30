@@ -204,12 +204,37 @@
     });
   }
 
+  function setupStatSources() {
+    const buttons = document.querySelectorAll(".stat-info");
+    function closeAll(except) {
+      buttons.forEach(function (btn) {
+        if (btn === except) return;
+        btn.setAttribute("aria-expanded", "false");
+        const panel = document.getElementById(btn.getAttribute("aria-controls"));
+        if (panel) panel.hidden = true;
+      });
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const open = btn.getAttribute("aria-expanded") === "true";
+        closeAll(btn);
+        btn.setAttribute("aria-expanded", String(!open));
+        const panel = document.getElementById(btn.getAttribute("aria-controls"));
+        if (panel) panel.hidden = open;
+      });
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeAll();
+    });
+  }
+
   renderSocial();
   setupTheme();
   setupMenu();
   setupTagline();
   setupReveal();
   setupCounters();
+  setupStatSources();
   setupTimeline();
   setupFilters();
   setupParallax();

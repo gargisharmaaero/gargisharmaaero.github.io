@@ -14,7 +14,7 @@
 }
 .journey-stats-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 12px;
   padding: 8px 0;
 }
@@ -155,7 +155,7 @@
 
 @media (max-width: 800px) {
   .journey-stats { top: 0; position: relative; }
-  .journey-stats-row { grid-template-columns: 1fr; }
+  .journey-stats-row { grid-template-columns: 1fr 1fr; }
   .road-viewport {
     height: auto;
     overflow: visible;

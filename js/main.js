@@ -81,7 +81,7 @@
     function tick() {
       const current = words[word];
       char += deleting ? -1 : 1;
-      el.innerHTML = 'A practice in <strong>' + current.slice(0, char) + "</strong>";
+      el.innerHTML = 'Teaching with <strong>' + current.slice(0, char) + "</strong>";
       let delay = deleting ? 40 : 80;
       if (!deleting && char === current.length) {
         delay = 1400;
